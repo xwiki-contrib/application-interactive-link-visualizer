@@ -10,7 +10,7 @@
   "author": "Rajat Khanduri",
   "license": "ISC",
   "dependencies": {
-    "graphology": "0.25.1",
+    "graphology": "0.26.0",
     "graphology-layout-forceatlas2": "0.10.1",
     "sigma": "2.4.0"
   },
